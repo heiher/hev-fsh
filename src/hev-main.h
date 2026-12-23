@@ -2,7 +2,7 @@
  ============================================================================
  Name        : hev-main.h
  Author      : hev <git@hev.cc>
- Copyright   : Copyright (c) 2017 - 2024 xyz
+ Copyright   : Copyright (c) 2017 - 2026 hev
  Description : Main
  ============================================================================
  */

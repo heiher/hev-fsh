@@ -2,7 +2,7 @@
  ============================================================================
  Name        : hev-fsh-token-manager.c
  Author      : hev <git@hev.cc>
- Copyright   : Copyright (c) 2023 xyz
+ Copyright   : Copyright (c) 2023 - 2026 hev
  Description : Fsh token manager
  ============================================================================
  */

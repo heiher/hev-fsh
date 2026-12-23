@@ -2,7 +2,7 @@
  ============================================================================
  Name        : hev-fsh-client-term-accept.h
  Author      : hev <git@hev.cc>
- Copyright   : Copyright (c) 2018 - 2021 xyz
+ Copyright   : Copyright (c) 2018 - 2021 hev
  Description : Fsh client term accept
  ============================================================================
  */

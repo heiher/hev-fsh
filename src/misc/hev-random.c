@@ -2,7 +2,7 @@
  ============================================================================
  Name        : hev-random.c
  Author      : hev <git@hev.cc>
- Copyright   : Copyright (c) 2021 xyz
+ Copyright   : Copyright (c) 2021 - 2026 hev
  Description : Random
  ============================================================================
  */
