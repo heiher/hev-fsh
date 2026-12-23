@@ -1,7 +1,7 @@
 /*
  ============================================================================
  Name        : hev-fsh-session-manager.h
- Author      : hev <r@hev.cc>
+ Author      : hev <git@hev.cc>
  Copyright   : Copyright (c) 2020 - 2021 xyz
  Description : Fsh session manager
  ============================================================================

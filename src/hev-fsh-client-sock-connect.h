@@ -1,7 +1,7 @@
 /*
  ============================================================================
  Name        : hev-fsh-client-sock-connect.h
- Author      : hev <r@hev.cc>
+ Author      : hev <git@hev.cc>
  Copyright   : Copyright (c) 2021 xyz
  Description : Fsh client sock connect
  ============================================================================

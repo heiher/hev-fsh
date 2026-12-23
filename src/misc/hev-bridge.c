@@ -1,7 +1,7 @@
 /*
  ============================================================================
  Name        : hev-bridge.c
- Author      : hev <r@hev.cc>
+ Author      : hev <git@hev.cc>
  Copyright   : Copyright (c) 2026 hev
  Description : Bridge Win32 handles to a socket
  ============================================================================

@@ -1,7 +1,7 @@
 /*
  ============================================================================
  Name        : hev-fsh-protocol.c
- Author      : hev <r@hev.cc>
+ Author      : hev <git@hev.cc>
  Copyright   : Copyright (c) 2017 - 2021 xyz
  Description : Fsh protocol
  ============================================================================

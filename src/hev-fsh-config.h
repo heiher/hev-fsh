@@ -1,7 +1,7 @@
 /*
  ============================================================================
  Name        : hev-fsh-config.h
- Author      : hev <r@hev.cc>
+ Author      : hev <git@hev.cc>
  Copyright   : Copyright (c) 2018 - 2023 xyz
  Description : Fsh Config
  ============================================================================
